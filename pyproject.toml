@@ -1,0 +1,10 @@
+[project]
+name = "etl-template"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "janus>=2.0.0",
+    "tqdm>=4.67.1",
+]
