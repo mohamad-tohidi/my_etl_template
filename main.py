@@ -42,9 +42,6 @@ async def main():
             break
     finally:
         print("\n🚀 Pipeline complete.")
-        extract_ch.close()
-        transform_ch.close()
-        done_ch.close()
 
 
 if __name__ == "__main__":
